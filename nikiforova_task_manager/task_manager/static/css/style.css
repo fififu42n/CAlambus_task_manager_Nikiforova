@@ -1,0 +1,9 @@
+body { background-color: #f5f6f8; }
+.task-card.task-done { opacity: .75; background-color: #eef7ee; }
+.task-card.task-done .task-title { text-decoration: line-through; }
+.task-card.task-overdue { border-left: 5px solid #dc3545; background-color: #fff5f5; }
+.task-card.task-priority-high { border-left: 5px solid #dc3545; }
+.task-card.task-priority-normal { border-left: 5px solid #17a2b8; }
+.task-card.task-priority-low { border-left: 5px solid #6c757d; }
+.task-card.task-overdue { border-left-color: #dc3545; }
+.task-description { white-space: pre-line; }
